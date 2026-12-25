@@ -1,34 +1,30 @@
 # Real Estate Database Management System
 
 ## Overview
-A relational database system developed using MySQL to manage the operations of a real estate company. The database organizes information about employees, managers, customers, properties, appointments, follow-ups, and sales transactions.
+Designed and implemented a relational database for a real estate company using MySQL. The system organizes and manages data related to employees, managers, customers, properties, appointments, follow-ups, and sales.
 
-## Database Design
-The database consists of seven related tables:
-- Employees
-- Managers
-- Customers
-- Properties
-- Appointments
-- Follow-ups
-- Sales
+## Database Design & Implementation
+- Designed the database schema based on the system's requirements.
+- Created an Entity Relationship Diagram (ERD) and database mapping.
+- Implemented a relational structure consisting of seven interconnected tables.
+- Applied database normalization up to Third Normal Form (3NF) to reduce data redundancy and improve data consistency.
+- Defined Primary Keys and Foreign Keys to establish relationships between entities.
+- Enforced referential integrity through relational constraints.
 
-Implemented primary key and foreign key constraints to define relationships between entities and maintain referential integrity.
-
-## SQL Operations
-- Created and modified database tables using CREATE and ALTER statements.
-- Inserted and updated records.
-- Retrieved data using SELECT queries.
-- Applied INNER JOIN and LEFT JOIN to combine related records.
-- Used aggregate functions such as COUNT, SUM, and MAX.
-- Applied GROUP BY, HAVING, WHERE, and ORDER BY for data analysis and filtering.
+## SQL Development
+- Implemented database schema using DDL statements (CREATE, ALTER).
+- Managed records using DML statements (INSERT, UPDATE).
+- Developed multi-table queries using INNER JOIN and LEFT JOIN.
+- Applied aggregate functions (COUNT, SUM, MAX).
+- Used GROUP BY and HAVING for grouped data analysis.
+- Applied filtering and sorting using WHERE and ORDER BY.
 
 ## Tools & Technologies
 - MySQL
 - SQL
-- Entity Relationship Diagram (ERD)
+- ERD & Database Mapping
 
 ## Project Structure
-- `MySQL_code.sql` – Database creation, table definitions, sample data, and SQL queries.
+- `MySQL_code.sql` – Database schema, table definitions, sample data, and SQL queries.
 - `DB_ERD.PNG` – Entity Relationship Diagram.
-- `DB mapping .PNG` – Database mapping diagram.
+- `DB mapping .PNG` – Relational database mapping.
